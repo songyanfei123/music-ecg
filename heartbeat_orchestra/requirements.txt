@@ -1,0 +1,7 @@
+streamlit
+requests
+spotipy
+matplotlib
+numpy
+pillow
+pandas
